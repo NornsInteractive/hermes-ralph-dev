@@ -59,6 +59,10 @@ Add a task management module to /Users/me/projects/todo-api:
 4. The agent checks the environment, prepares the docs and `.ralph/` files, then starts `ralph`.
 5. Ralph invokes Claude Code to audit, split tasks, and coordinate sub-agents while the agent reports progress and outcomes.
 
+## Try it on an isolated checkout
+
+Copy the example workspace to a disposable Git checkout. Ask the coordinator to add a small read-only status endpoint and a test; review the fix_plan and completion criteria before launch. Completion requires actual passing checks and reviewed diff, not just a string signal. On timeout/tool error keep plan and logs, stop normally, inspect and resume the reviewed state. Use only authorized tools; do not widen permissions automatically.
+
 ## Recommended setup
 
 - Keep `CLAUDE.md` short and use it only for project summary, stack, conventions, and doc pointers
